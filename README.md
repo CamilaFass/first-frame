@@ -2,7 +2,7 @@
 
 A friendly "start here" guide for people picking up photography as a hobby, with a camera or a phone.
 
-**Live site:** https://YOUR-USERNAME.github.io/first-frame/
+**Live site:** https://CamilaFass.github.io/first-frame/
 
 ## Features
 
