@@ -1,52 +1,24 @@
 # First Frame
 
-A beginner photography guide: an interactive exposure triangle, beginner gear tips,
-a "camera stores near me" map link, the phone apps I use, and books you can borrow
-from your local library.
+A friendly "start here" guide for people picking up photography as a hobby, with a camera or a phone.
 
-Built with [Astro](https://astro.build), with React for the interactive parts.
+**Live site:** https://YOUR-USERNAME.github.io/first-frame/
 
-## Editing the content
+## Features
 
-Most content lives in simple data files, so you can update it without touching the page code:
+- **Interactive exposure triangle.** Move aperture, shutter speed and ISO and watch a sample scene change: background blur, motion blur, grain and brightness.
+- **Beginner gear tips** that work anywhere, with a "camera stores near me" map link that searches in the visitor's own language.
+- **My current kit**, written from one beginner to another.
+- **Phone apps I use**, with App Store and Google Play links.
+- **Books and resources** with filters, and a "find it at a library near me" link for each book.
 
-| File | What it holds |
-| --- | --- |
-| `src/data/picks.json` | "My current pick": camera, lenses and accessories |
-| `src/data/apps.json` | Phone apps, descriptions and store links |
-| `src/data/resources.json` | Books (with library search) and free guides |
+## Built with
 
-Page layout and text: `src/pages/index.astro`. Colors and styles: `src/styles/global.css`.
+- [Astro](https://astro.build) for fast static pages
+- React for the interactive parts (exposure triangle, filters, map link)
+- Content kept in small JSON files (`src/data/`)
+- Deployed to GitHub Pages with GitHub Actions
 
-## Publishing on GitHub Pages (free)
+## Why I made it
 
-1. On github.com, signed in to your **personal** account, create a new public repository named `first-frame`.
-2. Click **Add file › Upload files** and drag in everything from this folder
-   (including the hidden `.github` folder; on a Mac press Cmd+Shift+. in Finder to see it). Commit to `main`.
-3. Go to **Settings › Pages** and set **Source** to **GitHub Actions**.
-4. Open the **Actions** tab and wait for "Deploy to GitHub Pages" to turn green (about a minute).
-   Your site is live at `https://<your-username>.github.io/first-frame/`.
-
-Every later change you commit to `main` republishes the site automatically.
-
-If you name the repository `<your-username>.github.io` instead, change `BASE_PATH`
-in `.github/workflows/deploy.yml` to `/`.
-
-## Getting found on Google
-
-1. Open [Google Search Console](https://search.google.com/search-console) and add your site's address as a **URL prefix** property.
-2. Verify with the **HTML tag** option: paste the `<meta name="google-site-verification" ...>` tag into the `<head>` in `src/layouts/Base.astro`, commit, wait for the deploy, then click Verify.
-3. Under **Sitemaps**, submit `sitemap-index.xml`.
-
-Google usually starts showing a new site within a few days to a few weeks.
-
-## Running it on your computer (optional)
-
-Needs [Node.js](https://nodejs.org) 22 or newer.
-
-```sh
-npm install
-npm run dev
-```
-
-Then open http://localhost:4321.
+I'm learning photography myself, and this is the guide I wish I'd found when I started.
