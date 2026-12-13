@@ -1,0 +1,136 @@
+---
+import Base from '../layouts/Base.astro';
+import ExposureTriangle from '../components/ExposureTriangle.jsx';
+import ResourceList from '../components/ResourceList.jsx';
+import StoreMapLink from '../components/StoreMapLink.jsx';
+import picks from '../data/picks.json';
+import apps from '../data/apps.json';
+import resources from '../data/resources.json';
+
+const title = 'First Frame: a beginner photography guide';
+const description =
+  'Learn photography from scratch: an interactive exposure triangle, beginner gear tips, camera stores near you, phone apps, and books at your local library.';
+---
+<Base title={title} description={description}>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="logo" href="#top">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#A63A0B" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="3.5"></circle></svg>
+        First Frame
+      </a>
+      <div class="nav-links">
+        <a href="#basics">Basics</a>
+        <a href="#gear">Gear</a>
+        <a href="#apps">Mobile</a>
+        <a href="#resources">Books and resources</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">For people picking up a camera, or a phone, for the first time</p>
+        <h1>Learn photography the way you wish someone had shown you.</h1>
+        <p class="hero-sub">Plain-language basics, a playground for the exposure triangle, beginner gear tips, and the books your local library already has.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#basics">Start with the basics</a>
+        <a class="btn btn-outline" href="#gear">Find gear near me</a>
+      </div>
+    </section>
+
+    <section id="basics">
+      <ExposureTriangle client:visible />
+    </section>
+
+    <section id="paths" class="section">
+      <h2 style="margin-bottom: 24px">Pick your path</h2>
+      <div class="grid">
+        <a class="card" href="#basics">
+          <span class="card-label">Start here</span>
+          <span class="card-title">The basics</span>
+          <span class="card-text">Light, focus, and the exposure triangle in plain words.</span>
+        </a>
+        <a class="card" href="#gear">
+          <span class="card-label">Your first camera</span>
+          <span class="card-title">Gear without the overwhelm</span>
+          <span class="card-text">What matters when you buy, what to skip, and where to shop near you.</span>
+        </a>
+        <a class="card" href="#apps">
+          <span class="card-label">No camera needed</span>
+          <span class="card-title">Mobile photography</span>
+          <span class="card-text">The phone apps I use for shooting and editing, plus official guides for your phone.</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="gear" class="section">
+      <div class="section-head">
+        <h2>Beginner gear near you</h2>
+        <span style="font-size: 14px; color: var(--ink-soft)">Works wherever you are</span>
+      </div>
+      <div class="grid">
+        <div class="tier">
+          <span class="tier-title">Start with your phone</span>
+          <span class="card-text">$0. A free editing app and a cheap phone tripod go a long way.</span>
+        </div>
+        <div class="tier">
+          <span class="tier-title">First camera, used</span>
+          <span class="card-text">Any entry-level mirrorless or DSLR from the last several years, with its kit lens. Check the shutter count and test it before paying.</span>
+        </div>
+        <div class="tier">
+          <span class="tier-title">First camera, new</span>
+          <span class="card-text">Look at entry-level kits that come with a lens. Skip the bundles of extra accessories; add a spare battery and a memory card instead.</span>
+        </div>
+      </div>
+      <div class="map-row">
+        <StoreMapLink client:load />
+        <span>Opens a map of photography shops around you, searched in your language. Buying used? Try MPB, Kijiji or Facebook Marketplace.</span>
+      </div>
+
+      <div class="picks">
+        <div class="picks-intro">
+          <span class="eyebrow" style="margin: 0">My current pick, {picks.year}</span>
+          <h3 class="card-title">{picks.camera}</h3>
+          <span class="card-text">{picks.intro}</span>
+        </div>
+        <div class="picks-items grid-tight">
+          {picks.items.map((item) => (
+            <div class="pick">
+              <b>{item.name}</b>
+              <span>{item.note}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="section">
+      <h2>Phone apps I use</h2>
+      <p class="lead">What's on my iPhone right now, for shooting and editing.</p>
+      <div class="grid-tight">
+        {apps.map((app) => (
+          <div class="app">
+            <b>{app.name}</b>
+            <p>{app.description}</p>
+            <div class="app-links">
+              <a href={app.appStore} target="_blank" rel="noopener">App Store</a>
+              {app.googlePlay
+                ? <a href={app.googlePlay} target="_blank" rel="noopener">Google Play</a>
+                : <span>iPhone only</span>}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section id="resources" class="section">
+      <h2>Books and resources</h2>
+      <p class="lead">Borrow before you buy. Each book links to the libraries near you that hold it.</p>
+      <ResourceList client:visible items={resources} />
+    </section>
+  </main>
+
+  <footer class="site-footer">First Frame, a beginner photography guide.</footer>
+</Base>

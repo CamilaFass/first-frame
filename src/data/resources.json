@@ -1,0 +1,8 @@
+[
+  { "title": "Understanding Exposure", "meta": "Book by Bryan Peterson · Beginner · Camera", "tags": ["Books", "Camera"], "libraryQuery": "Understanding Exposure Bryan Peterson" },
+  { "title": "Read This If You Want to Take Great Photographs", "meta": "Book by Henry Carroll · Beginner · Any camera", "tags": ["Books", "Mobile", "Camera"], "libraryQuery": "Read This If You Want to Take Great Photographs Henry Carroll" },
+  { "title": "The Photographer's Eye", "meta": "Book by Michael Freeman · Composition", "tags": ["Books", "Camera", "Mobile"], "libraryQuery": "The Photographer's Eye Michael Freeman" },
+  { "title": "iPhone User Guide: Camera", "meta": "Official Apple guide · Free · Always up to date", "tags": ["Free", "Mobile"], "url": "https://support.apple.com/guide/iphone/iph263472f78/ios", "cta": "Open guide" },
+  { "title": "Samsung photography tips for smartphones", "meta": "Official Samsung guide · Free · Galaxy phones", "tags": ["Free", "Mobile"], "url": "https://www.samsung.com/uk/mobile-phone-buying-guide/photography-tips-for-smartphone/", "cta": "Open guide" },
+  { "title": "Cambridge in Colour photography tutorials", "meta": "Free online tutorials · Beginner · Camera", "tags": ["Free", "Camera"], "url": "https://www.cambridgeincolour.com/tutorials/", "cta": "Open tutorials" }
+]

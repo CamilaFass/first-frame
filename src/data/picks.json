@@ -1,0 +1,11 @@
+{
+  "year": 2026,
+  "camera": "Canon EOS R50",
+  "intro": "I'm a beginner too. This is the kit I chose and I'm learning with, not a sponsored list. I'll update it as I learn what works.",
+  "items": [
+    { "name": "RF-S 18-45mm STM", "note": "The kit lens. Light, versatile, great for everyday and travel." },
+    { "name": "Next lens: RF 50mm f/1.8 STM", "note": "Small and bright. Portraits with a blurry background and better low light." },
+    { "name": "Light travel tripod", "note": "For night shots, slow shutter speeds and self-portraits." },
+    { "name": "Clear protective filters", "note": "Sized to each lens: 49 mm for the 18-45mm, 43 mm for the 50mm." }
+  ]
+}

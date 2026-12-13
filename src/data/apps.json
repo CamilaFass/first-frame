@@ -1,0 +1,7 @@
+[
+  { "name": "Project Indigo", "description": "Adobe's free camera app. More natural, less over-processed photos, with manual controls.", "appStore": "https://apps.apple.com/app/project-indigo/id6742591546", "googlePlay": null },
+  { "name": "Snapseed", "description": "Free editor from Google. Easy fixes, healing brush and edits on just one part of a photo.", "appStore": "https://apps.apple.com/app/snapseed/id439438619", "googlePlay": "https://play.google.com/store/apps/details?id=com.niksoftware.snapseed" },
+  { "name": "Dazz Cam", "description": "Vintage film camera looks, with grain, light leaks and date stamps.", "appStore": "https://apps.apple.com/app/id1422471180", "googlePlay": null },
+  { "name": "Lightroom", "description": "Detailed editing and presets. The core tools are free, extras are paid.", "appStore": "https://apps.apple.com/app/878783582", "googlePlay": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile" },
+  { "name": "Photon", "description": "Full manual camera: shutter, ISO, focus and RAW photos.", "appStore": "https://apps.apple.com/app/photon-camera/id1439310090", "googlePlay": null }
+]
